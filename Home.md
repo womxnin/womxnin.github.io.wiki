@@ -1,6 +1,6 @@
 Welcome to the womxnin.github.io wiki!
 
-Since github pages <username>.github.io requires the master branch to contain production code:
+Since github pages `<username>.github.io` requires the master branch to contain production code:
 
 The `dev` branch contains the source code for developing, building and running the deployment of the website.
 
